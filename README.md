@@ -68,6 +68,12 @@ Open **Dock Settings → Appearance → Icons & indicators → Icon style**.
 | **Colorize** | One hue across the dock, with the original shading and neutral tones preserved by default. Choose grey for greyscale. |
 | **Symbolic (monochrome line art)** | A single line color. CinnaDock uses the theme's symbolic icon when available and generates line art for the rest. |
 
+**Colorize** · Green app icons with a matching two-window badge on Chrome.
+
+![CinnaDock with green-tinted icons, white details and a green badge showing two Chrome windows](docs/screenshots/dock-colorize.png)
+
+**Symbolic** · Green line art with hover magnification on Screenshot.
+
 ![Green symbolic icons with the Screenshot icon magnified](docs/screenshots/dock-symbolic.png)
 
 In **Symbolic** mode, contrast, line weight, border width and border inset
