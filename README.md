@@ -8,9 +8,9 @@ directly to that window, even on another workspace.
 
 [Install or update](#install-or-update) · [Using the dock](#using-the-dock) · [Icon styles](#icon-styles) · [Visibility](#visibility) · [Troubleshooting](#troubleshooting)
 
-**New in v71.0** — Tint the white parts of a single icon separately from its
-grey areas. You can also choose the [window-count badge color](#window-count-badges)
-independently of the running indicator.
+**New in v73.0** — Auto-hide now uses a timed slide in both directions.
+The dock can reverse smoothly from its current position when you return
+to the screen edge. [Read the release notes](RELEASE_NOTES.md).
 
 ## Install or update
 
@@ -26,7 +26,7 @@ bash install.sh
 ~/.local/bin/cinnadock --version
 ```
 
-The version command should print `CinnaDock 71.0`. The installer starts the
+The version command should print `CinnaDock 73.0`. The installer starts the
 dock immediately and enables it at login. It uses the system Python 3, GTK 3,
 PyGObject and Cairo bindings. It installs no system or Python packages.
 
